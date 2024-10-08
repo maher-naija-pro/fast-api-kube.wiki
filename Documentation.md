@@ -13,6 +13,16 @@ Welcome to the fast-api-kube wiki!
 | `RATE_LIMIT_WINDOW`    | Time window (in seconds) for rate limiting requests.         | `60`             | Optional              |
 | `RETRY_LIMIT`          | Maximum number of retries allowed for failed requests.       | `60`             | Optional              |
 
+###  Add an env var:
+To add environment variable to docker and docker-compose update these files:
+
+- Docker-compose-file:28  => environment:
+- Get the env var form python code using:
+```
+ import os
+ ENV_NAME =  os.getenv("ENV_NAME")
+```
+NB: Fixed version should mbe added
 ## Deep Configuration
 ### Customizing `Dockerfile`
 The `Dockerfile` Below are the default configurations that you may want to adjust based on your specific project needs:
