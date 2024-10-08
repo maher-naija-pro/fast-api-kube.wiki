@@ -1,6 +1,3 @@
-# Security Headers Explanation
-
-This table describes each security header set in the response and its purpose in enhancing security and privacy.
 
 # Security Headers Explanation
 
