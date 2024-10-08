@@ -1,16 +1,6 @@
 Welcome to the fast-api-kube wiki!
 
 
-
-###  Add an env var:
-To add environment variable to docker and docker-compose update these files:
-
-- Docker-compose-file:28  => environment:
-- Get the env var form python code using:
-```
- import os
- ENV_NAME =  os.getenv("ENV_NAME")
-```
 NB: Fixed version should mbe added
 ## Deep Configuration
 ### Customizing `Dockerfile`
