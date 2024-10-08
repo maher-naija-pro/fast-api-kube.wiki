@@ -9,3 +9,14 @@
 | `RATE_LIMIT_REQUESTS`  | Maximum number of requests allowed within the time window.   | `100`            | Optional              |
 | `RATE_LIMIT_WINDOW`    | Time window (in seconds) for rate limiting requests.         | `60`             | Optional              |
 | `RETRY_LIMIT`          | Maximum number of retries allowed for failed requests.       | `60`             | Optional              |
+
+
+###  Add an env var:
+To add environment variable to docker and docker-compose update these files:
+
+- Docker-compose-file:28  => environment:
+- Get the env var form python code using:
+```
+ import os
+ ENV_NAME =  os.getenv("ENV_NAME")
+```
